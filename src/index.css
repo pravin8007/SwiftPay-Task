@@ -1,0 +1,434 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+:root {
+  --theme: #3c3041;
+  --blue: #18bede;
+  --white: #fff;
+  --gray: #d7d7d7;
+  -purple-grey: #8f8297;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  color: var(--white);
+  background-color: var(--theme);
+  font-family: "Inter", sans-serif;
+  --webkit-font-smoothing: antialiased;
+  --moz-osx-font-smoothing: grayscale;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.header {
+  padding: 0px;
+  margin: 20px;
+  line-height: 1.5;
+  gap: 0px;
+}
+
+#homefood {
+  padding: 0px;
+  margin: 0px;
+  color: red;
+  font-size: 20px;
+  font-weight: 500;
+  font-family: "Montserrat", sans-serif;
+}
+
+.upperCard {
+  position: relative;
+  background-color: white;
+  color: black;
+  padding: 15px;
+  margin-top: 20px;
+  width: 400px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+}
+
+.App {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.upperCard h1,
+.upperCard h2,
+.upperCard h3,
+.upperCard h4,
+.upperCard h5,
+.upperCard h6 {
+  margin: 0;
+  padding: 0;
+}
+
+.header {
+  width: 450px;
+  box-sizing: border-box;
+  padding: 0px;
+  margin: 20px 0;
+  line-height: 1.5;
+  gap: 0px;
+  text-align: left;
+}
+
+.header p {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 400;
+  color: var(--white);
+}
+
+#homefood {
+  padding: 0px;
+  margin: 0px;
+  color: #e05a2b;
+  font-size: 26px;
+  font-weight: 700;
+  font-family: "Montserrat", sans-serif;
+}
+
+.upperCard h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.upperCard .phone {
+  font-size: 15px;
+  color: #6b6b6b;
+  margin-top: 4px !important;
+}
+
+.upperCard hr {
+  border: none;
+  border-top: 1px solid #eee;
+  margin: 15px 0 !important;
+}
+
+.Details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 12px 0;
+  padding: 0;
+}
+
+.orderLabel {
+  color: #a09aa5;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.viewOrder {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #a09aa5;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.Details h4 {
+  font-size: 17px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.Details h6 {
+  font-size: 14px;
+  font-weight: 400;
+  color: #4a4a4a;
+}
+
+.amountBold {
+  font-size: 17px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.amountLight {
+  font-size: 14px;
+  font-weight: 400;
+  color: #4a4a4a;
+}
+
+.savings {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  margin: 10px 0;
+  padding: 8px 12px;
+  color: #e05a2b;
+  background-color: #fbe3d9;
+  border-radius: 6px;
+  width: fit-content;
+  margin-left: auto;
+}
+
+.savingsIcon {
+  width: 20px;
+  height: 20px;
+  background-color: #e05a2b;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.savings h5 {
+  margin: 0;
+  padding: 0;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.Details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 25px 0;
+  padding: 0;
+}
+p {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.lowerCard {
+  position: relative;
+  margin-top: -170px;
+  width: 480px;
+  min-height: 680px;
+  padding: 0 20px;
+  padding-top: 170px !important;
+  background-color: rgb(239, 239, 239);
+  color: black;
+  border-radius: 40px;
+  z-index: 1;
+  transition: min-height 0.2s ease;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+.footer {
+  margin: 0 -20px;
+  margin-top: auto;
+}
+
+.footer button {
+  width: 100%;
+  padding: 18px 0;
+  background-color: #e05a2b;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  border: none;
+  border-radius: 0 0 40px 40px;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.footer button:hover {
+  background-color: #c94e23;
+}
+
+.lowerCard h5 {
+  font-weight: 500;
+}
+
+.paymentMethods {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.paymentMethod {
+  background-color: white;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid transparent;
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.05);
+  transition: border-color 0.15s ease;
+}
+
+.paymentMethod.active {
+  border-color: #e05a2b;
+}
+
+.methodHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  cursor: pointer;
+}
+
+.methodLeft {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.methodIcon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid #e0e0e0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.methodLabel {
+  font-size: 15px;
+  color: #333;
+}
+
+.chevron {
+  display: flex;
+  transition: transform 0.2s ease;
+}
+
+.chevron.open {
+  transform: rotate(180deg);
+}
+
+.methodContent {
+  padding: 0 20px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.brandRow {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  padding: 10px 0;
+}
+
+.brandItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.brandCircle {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.brandLabel {
+  font-size: 13px;
+  color: #444;
+}
+
+.brandItem.selected .brandCircle {
+  box-shadow: 0 0 0 3px rgba(224, 90, 43, 0.4);
+}
+
+.selectBox {
+  padding: 12px 14px;
+  border: 1px solid #e05a2b;
+  border-radius: 4px;
+  font-size: 14px;
+  color: #333;
+  background-color: white;
+}
+
+.fieldLabel {
+  font-size: 13px;
+  color: #333;
+  margin-top: 4px;
+}
+
+.cardInput {
+  padding: 12px 14px;
+  border: none;
+  border-radius: 6px;
+  background-color: #eeeeee;
+  font-size: 14px;
+  color: #333;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.cardRow {
+  display: flex;
+  gap: 15px;
+}
+
+.cardCol {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cvvCol {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.expiryRow {
+  display: flex;
+  gap: 10px;
+}
+
+.saveCardRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #333;
+  margin-top: 4px;
+}
+
+.saveCardRow a {
+  color: #2e7d32;
+  text-decoration: none;
+}
+
+.poweredBy {
+  text-align: center;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  font-size: 13px;
+  color: #777;
+}
+
+.poweredBy .swift {
+  background-color: #2e7d32;
+  color: white;
+  border-radius: 4px;
+  padding: 1px 5px;
+  font-weight: bold;
+}
+
+.poweredBy .pay {
+  color: #2e7d32;
+}
